@@ -1,5 +1,7 @@
 # dsh-model-pricing
 
+Verified with DeepSeek Harness `0.2.2-rc.5` (host startup and offline tests).
+
 **Compare LLM API prices before you pick a model — and see what you actually paid
 after you used it.** A plugin for
 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) that puts a

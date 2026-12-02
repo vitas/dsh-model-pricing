@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow
 semantic versioning.
 
+## [0.6.2] - 2026-12-02
+
+- Verify plugin startup with DeepSeek Harness `0.2.2-rc.5` and run the offline test suite.
+- Document the verified DSH runtime for this compatibility release.
+- Remove seven expired B.AI promotions from the active contribution feed.
+
 ## [0.6.1] - 2026-09-30
 
 The settings form is now on the plugin's own page, the way the shipped plugins do
